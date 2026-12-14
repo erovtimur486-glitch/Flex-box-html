@@ -1,0 +1,85 @@
+body{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+#box{
+    display: flex;
+    gap:20px;
+    flex-wrap: wrap;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 100px;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+}
+#img_1{
+    background: url("Img/Арбуз.jpg");
+    background-size: cover;
+    width: 100%;
+    height: 80px; 
+}
+#img_2{
+    background: url("Img/Банан.jpg");
+    background-size: cover;
+    width: 100%;
+    height: 80px; 
+}
+#img_3{
+    background: url("Img/Огурец.webp");
+    background-size: cover;
+    width: 100%;
+    height: 80px; 
+}
+#img_4{
+    background: url("Img/Помидор.jfif");
+    background-size: cover;
+    width: 100%;
+    height: 80px; 
+}
+#img_5{
+    background: url("Img/Лагман.webp");
+    background-size: cover;
+    width: 100%;
+    height: 80px; 
+}
+#img_6{
+    background: url("Img/Брокколи.jfif");
+    background-size: cover;
+    width: 100%;
+    height: 80px; 
+}
+#img_7{
+    background: url("Img/Мка.jfif");
+    background-size: cover;
+    width: 100%;
+    height: 80px; 
+}
+#img_8{
+    background: url("Img/Велосипед.webp");
+    background-size: cover;
+    width: 100%;
+    height: 80px; 
+}
+#header{
+    content: "";
+    height: 100px;
+    background-color: darkgrey;
+    margin-bottom: 20px;
+}
+#footer{
+    content: "";
+    margin-top: auto;
+    background-color: darkgray;
+    height: 100px;
+}
+/* #chek{
+    height: 2000px;
+    content: "";
+} */

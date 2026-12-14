@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+}
+.news {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    grid-auto-rows: minmax(140px, auto); 
+    gap: 16px;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    text-align: center;
+    padding: 15px;
+    border: 1px solid rgb(200, 205, 211);
+    border-radius: 5px;
+}
+
+.main {
+    grid-column: span 2; 
+    grid-row: span 2;    
+    background: rgb(199, 216, 239);
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    text-align: center;
+    padding: 15px;
+    border: 1px solid rgb(200, 205, 211);
+    border-radius: 5px;
+}
+
+.header {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
